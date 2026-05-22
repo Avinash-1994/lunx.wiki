@@ -1,58 +1,24 @@
-# Welcome to the Urja Documentation Hub ⚡
+# Welcome to the Sparx Documentation Hub
 
-> **Urja** (Sanskrit: **ऊर्जा**) — *The Primal Energy of Creation.*
+> **Sparx** - The Ultimate Modern Build Tool and Orchestrator.
 
-Urja is not just another build tool. It is an **AI-driven, Rust-accelerated orchestration engine** designed to solve the complexity of modern web development. Whether you're building a lightweight React app or a massive Micro-Frontend monorepo, Urja provides the "energy" to make your builds faster, smarter, and more stable.
-
----
-
-## 🌟 Why Urja?
-
-In an era of fragmented tooling, Urja brings everything under a single, deterministic roof:
-
-*   **⚡ Blazing Speed**: Powered by Rust-native workers for heavy-duty I/O and hashing.
-*   **🤖 AI Autonomy**: A self-healing engine that learns to fix your build errors so you don't have to.
-*   **🧩 Universal Soul**: Version-agnostic framework adapters that work with what you have.
-*   **🛡️ Governance-Ready**: Built-in architectural boundaries to keep your codebase clean.
+Sparx is a modern JS/TS build tool designed for high-performance development, boasting sub-100ms HMR, native Module Federation support, 19 meta-framework adapters, a comprehensive supply chain security pipeline, and a SQLite-backed intelligent cache.
 
 ---
 
-## 🗺️ Explore the Knowledge Base
+## Core Philosophy
 
-To get the most out of Urja, explore our deep-dive documentation pages:
+In an era of fragmented tooling, Sparx brings everything under a single, deterministic, high-speed ecosystem:
 
-### 🚀 [[Core Features]]
-*Go beyond the surface. Learn about our AI Healer, Universal Transformers, and high-concurrency execution strategy.*
-
-### 🏗️ [[Project Structure]]
-*Understand the internal anatomy of the Urja engine—from the 10-stage build pipeline to the native Rust worker interface.*
-
-### 🔄 [[Real time Configuration Sync]]
-*Master the live synchronization API. Learn how to update build contexts on-the-fly with enterprise-grade security.*
-
-### 🪟 [[Cross Platform Stability]]
-*See how we maintain 100% build parity between Linux, macOS, and Windows environments.*
+* **Blazing Speed**: Powered by SWC for JS/TS compilation and LightningCSS for stylesheets.
+* **Unified Pipeline**: Out-of-the-box support for 19 modern frameworks/meta-frameworks (React, Vue, Svelte, Solid, Next.js, Nuxt, Astro, SvelteKit, etc.).
+* **Enterprise Ready**: Native Module Federation and Micro-Frontend orchestration built-in.
+* **Zero-Trust Security**: Pre-configured Supply Chain audits, CVE scanning, lockfile validation, and strict CSP headers.
+* **Smart Performance**: Persistent build cache using SQLite and SHA-256 fingerprinting.
 
 ---
 
-## 🚀 Getting Started
+## Explore the Knowledge Base
 
-If you are new to the ecosystem, the fastest way to feel the energy is via our CLI:
-
-```bash
-# Initialize a new project
-npx urja init
-
-# Start the high-performance dev server
-urja dev
-
-# Build for production with AI optimization
-urja build
-```
-
----
-
-## 🤝 Project Governance
-Urja is currently in **Phase H (Ecosystem Seeding)**. We are focused on stabilizing the core engine while allowing the community to build powerful adapters through our official [[Plugin Contract]].
-
-> **Status**: `v1.0.0-freeze` (Governance Mode: **Active**)
+* [[Getting Started]] - Installation, CLI usage, and first build.
+* [[CLI Reference]] - Complete breakdown of commands, flags, and environments.
